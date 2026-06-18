@@ -46,8 +46,7 @@ The SVI dashboard highlights the relationship between community vulnerability an
 > *SOCIAL VULNERABILITY INDEX DASHBOARD*
 
 
-![SVI Analysis](./screenshot/svi category analysis.jpg)
-
+![SVI_Analysis](./screenshot/svi_category_analysis.jpg)
 
 
 ## Story
